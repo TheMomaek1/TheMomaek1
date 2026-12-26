@@ -12,7 +12,7 @@ I build health technology at MIT CSAIL and Femmli, and study what machine learni
 
 | Project | What came out of it |
 | --- | --- |
-| **Trackers for moving targets**, April 2026 | Tested five training-free trackers on all 60 VOT2018 sequences. CSRT was the strongest, with 0.27 IoU at 35 frames per second. |
+| **[Trackers for moving targets](https://github.com/TheMomaek1/aoi-tracking-benchmark)**, April 2026 | Tested five training-free trackers on all 60 VOT2018 videos. CSRT was the strongest, with 0.29 IoU at 31 frames per second. I then built a pipeline where a person labels a few frames and the tracker fills in the rest. In simulation, it matched simple interpolation with about half the labels. |
 | **[Reading text back out of BERT](https://github.com/TheMomaek1/bert-token-identifiability)**, December 2025 | Trained probes that turn BERT-base's hidden states back into the input text. On 1.4 million held-out Wikipedia tokens, they recovered 100% from layer 5 and 99.97% from the last layer. |
 | **[NYC subway optimization](https://github.com/TheMomaek1/New-York-City-Subway-Routing-Optimization)**, November 2025 | A mixed-integer linear program in Julia that sets how often each line runs in the morning rush. It found 0.45% less total rider time than the published timetable with the same train time, so that timetable is already close to the best the model can find. |
 
