@@ -1,10 +1,12 @@
 <a href="https://themomaek1.github.io"><img src="banner.jpg" alt="Junji Qu, in black type beside an ink wash painting of peaks above mist, signed 曲俊吉 with a red seal" width="100%"></a>
 
-I build health technology at MIT CSAIL and study what machine learning models see, remember and give away. I finish my bachelor's in AI and Decision Making at MIT in 2027 and stay for a Master of Engineering. I'm open to AI engineering internships.
+I build health technology at MIT CSAIL and Femmli, and study what machine learning models see, remember and give away. I finish my bachelor's in AI and Decision Making at MIT in 2027 and stay for a Master of Engineering. I'm open to AI engineering internships.
 
 ### Now
 
-**Cognitive health app.** A Swift app that supports preliminary cognitive health screening, deployed at Massachusetts General Hospital. I'm adding eye tracking on the iPad. MIT CSAIL, with Randall Davis.
+**Oura Ring integration.** I lead the direct Oura Ring sync for a health-tracking app in React Native, and built its end-to-end tests for iOS and Android. Femmli, via Amity Platforms, part-time.
+
+**Cognitive health app.** A Swift app for cognitive health screening, deployed at Massachusetts General Hospital. I'm adding eye tracking on the iPad. MIT CSAIL, with Randall Davis.
 
 ### Recent work
 
@@ -16,7 +18,7 @@ I build health technology at MIT CSAIL and study what machine learning models se
 
 ### Tools
 
-Python, C and assembly, Swift, Julia, JavaScript. PyTorch, NumPy, OpenCV, Gurobi.
+Python, C and assembly, Swift, Julia, JavaScript. PyTorch, NumPy, OpenCV, React Native, Claude Code, Gurobi.
 
 ### Elsewhere
 
