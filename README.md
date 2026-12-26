@@ -12,7 +12,7 @@ I build health technology at MIT CSAIL and study what machine learning models se
 | --- | --- |
 | **Trackers for moving targets**, April 2026 | Tested five training-free trackers on all 60 VOT2018 sequences. CSRT was the strongest, with 0.27 IoU at 35 frames per second. |
 | **Reading text back out of BERT**, December 2025 | Trained probes that recover 99.998% of input tokens from BERT-base's hidden states. |
-| **[NYC subway optimization](https://github.com/TheMomaek1/New-York-City-Subway-Routing-Optimization)**, November 2025 | A team model in Julia and Gurobi that decides how often each line should run at rush hour. |
+| **[NYC subway optimization](https://github.com/TheMomaek1/New-York-City-Subway-Routing-Optimization)**, November 2025, rebuilt December 2026 | A mixed-integer linear program in Julia that sets how often each line runs in the morning rush. It found 0.45% less total rider time than the published timetable with the same train time, so that timetable is already close to the best the model can find. |
 
 ### Tools
 
