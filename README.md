@@ -1,4 +1,4 @@
-<a href="https://themomaek1.github.io"><img src="banner.jpg" alt="Junji Qu, in black type beside an ink wash painting of peaks above mist, with a red seal reading JQ" width="100%"></a>
+<a href="https://themomaek1.github.io"><img src="banner.jpg" alt="Junji Qu, in black type beside an ink wash painting of peaks above mist, signed 曲俊吉 with a red seal" width="100%"></a>
 
 I build health technology at MIT CSAIL and study what machine learning models see, remember and give away. I finish my bachelor's in AI and Decision Making at MIT in 2027 and stay for a Master of Engineering. I'm open to AI engineering internships.
 
